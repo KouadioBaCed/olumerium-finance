@@ -4,7 +4,7 @@ export const COMPANY: CompanyInfo = {
   name: "OLUMERIUM FINANCE",
   legalName: "Olumerium Finance",
   group: "OLUMERIUM GROUP",
-  groupUrl: "https://www.olumeriumgroup.com",
+  groupUrl: "https://olumeriumgroup.netlify.app/",
   tagline: "Financer les ambitions. Accélérer la croissance.",
   taglineLines: ["Financer les ambitions.", "Accélérer la croissance."],
   positioning: "La branche financière du Groupe OLUMERIUM.",
