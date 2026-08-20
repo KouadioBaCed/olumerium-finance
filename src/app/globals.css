@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root {
+  /* Charte graphique OLUMERIUM FINANCE — branche financière du Groupe OLUMERIUM */
+  --color-navy: #061a3a;
+  --color-navy-secondary: #0b2a4a;
+  --color-gold: #c98a16;
+  --color-gold-light: #d49a20;
+  --color-white: #ffffff;
+  --color-offwhite: #f5f6f8;
+  --color-slate: #64748b;
+  --color-ink: #0a0a0a;
+
+  --font-display: var(--font-cormorant), "Times New Roman", serif;
+  --font-body: var(--font-inter), "Segoe UI", sans-serif;
+  --font-label: var(--font-inter), "Segoe UI", sans-serif;
+}
+
+@theme inline {
+  --color-navy: var(--color-navy);
+  --color-navy-secondary: var(--color-navy-secondary);
+  --color-gold: var(--color-gold);
+  --color-gold-light: var(--color-gold-light);
+  --color-offwhite: var(--color-offwhite);
+  --color-slate: var(--color-slate);
+  --color-ink: var(--color-ink);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-label: var(--font-label);
+
+  --animate-fade-up: fade-up 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-navy);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-navy);
+}
+
+/* Thin gold divider used throughout the brand system */
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    var(--color-gold) 0%,
+    var(--color-gold-light) 50%,
+    var(--color-gold) 100%
+  );
+}
+
+.text-gold-gradient {
+  background: linear-gradient(
+    90deg,
+    #8c6418 0%,
+    var(--color-gold) 35%,
+    var(--color-gold-light) 60%,
+    var(--color-gold) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-navy-gradient {
+  background: linear-gradient(
+    160deg,
+    var(--color-navy) 0%,
+    var(--color-navy-secondary) 100%
+  );
+}
+
+/* Focus visibility for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
