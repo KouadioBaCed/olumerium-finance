@@ -33,7 +33,7 @@ export default function Navbar() {
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-500",
-        (scrolled || open) && "shadow-[0_1px_0_0_rgba(201,138,22,0.25)]",
+        (scrolled || open) && "shadow-[0_1px_0_0_rgba(201,151,43,0.25)]",
         open
           ? "bg-navy"
           : scrolled

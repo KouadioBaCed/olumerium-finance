@@ -1,11 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  /* Charte graphique OLUMERIUM FINANCE — branche financière du Groupe OLUMERIUM */
-  --color-navy: #061a3a;
-  --color-navy-secondary: #0b2a4a;
-  --color-gold: #c98a16;
-  --color-gold-light: #d49a20;
+  /* Charte graphique OLUMERIUM GROUP — déclinaison FINANCE */
+  --color-navy: #020814;
+  --color-navy-deep: #071c3a;
+  --color-navy-corporate: #0b2a54;
+  --color-royal: #1555a0;
+  --color-gold: #c9972b;
+  --color-gold-light: #f2c866;
+  --color-gold-champagne: #e6b94f;
+  --color-pearl: #d9dee5;
   --color-white: #ffffff;
   --color-offwhite: #f5f6f8;
   --color-slate: #64748b;
@@ -18,9 +22,13 @@
 
 @theme inline {
   --color-navy: var(--color-navy);
-  --color-navy-secondary: var(--color-navy-secondary);
+  --color-navy-deep: var(--color-navy-deep);
+  --color-navy-corporate: var(--color-navy-corporate);
+  --color-royal: var(--color-royal);
   --color-gold: var(--color-gold);
   --color-gold-light: var(--color-gold-light);
+  --color-gold-champagne: var(--color-gold-champagne);
+  --color-pearl: var(--color-pearl);
   --color-offwhite: var(--color-offwhite);
   --color-slate: var(--color-slate);
   --color-ink: var(--color-ink);
@@ -86,7 +94,8 @@ body {
   background: linear-gradient(
     160deg,
     var(--color-navy) 0%,
-    var(--color-navy-secondary) 100%
+    var(--color-navy-deep) 55%,
+    var(--color-navy-corporate) 100%
   );
 }
 

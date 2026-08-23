@@ -29,7 +29,7 @@ export default function BrandMotif({
             y1="0"
             x2={i * 50}
             y2="400"
-            stroke="#C98A16"
+            stroke="#C9972B"
             strokeOpacity="0.12"
             strokeWidth="1"
           />
@@ -41,7 +41,7 @@ export default function BrandMotif({
             y1={i * 50}
             x2="400"
             y2={i * 50}
-            stroke="#C98A16"
+            stroke="#C9972B"
             strokeOpacity="0.12"
             strokeWidth="1"
           />
@@ -64,12 +64,12 @@ export default function BrandMotif({
           strokeWidth="1.5"
         />
         {[0, 60, 120, 180, 240, 300, 360, 400].map((x) => (
-          <line key={x} x1={x} y1="0" x2={x} y2="200" stroke="#C98A16" strokeOpacity="0.06" strokeWidth="1" />
+          <line key={x} x1={x} y1="0" x2={x} y2="200" stroke="#C9972B" strokeOpacity="0.06" strokeWidth="1" />
         ))}
         <defs>
           <linearGradient id="chartGrad" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#C98A16" stopOpacity="0.25" />
-            <stop offset="100%" stopColor="#D49A20" stopOpacity="0.8" />
+            <stop offset="0%" stopColor="#C9972B" stopOpacity="0.25" />
+            <stop offset="100%" stopColor="#F2C866" stopOpacity="0.8" />
           </linearGradient>
         </defs>
       </svg>
@@ -83,11 +83,11 @@ export default function BrandMotif({
       aria-hidden="true"
       className={cn("pointer-events-none", className)}
     >
-      <circle cx="60" cy="340" r="220" stroke="#C98A16" strokeOpacity="0.3" strokeWidth="1" />
-      <circle cx="60" cy="340" r="170" stroke="#C98A16" strokeOpacity="0.18" strokeWidth="1" />
+      <circle cx="60" cy="340" r="220" stroke="#C9972B" strokeOpacity="0.3" strokeWidth="1" />
+      <circle cx="60" cy="340" r="170" stroke="#C9972B" strokeOpacity="0.18" strokeWidth="1" />
       <path
         d="M -40 200 A 240 240 0 0 1 300 -20"
-        stroke="#D49A20"
+        stroke="#F2C866"
         strokeOpacity="0.35"
         strokeWidth="1"
       />
